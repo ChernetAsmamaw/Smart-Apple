@@ -1,0 +1,125 @@
+{
+ "resourceType": "Bundle",
+ "type": "transaction",
+ "entry": [
+  {
+   "resource": {
+    "resourceType": "Patient",
+    "id": "btc-ontario-002",
+    "meta": {
+     "tag": [
+      {
+       "system": "urn:before-the-chair:source",
+       "code": "synthea"
+      }
+     ]
+    },
+    "identifier": [
+     {
+      "system": "urn:before-the-chair:test-patient",
+      "value": "btc-ontario-002"
+     }
+    ],
+    "name": [
+     {
+      "use": "official",
+      "family": "White193",
+      "given": [
+       "Sebrina910",
+       "Lyla842"
+      ],
+      "prefix": [
+       "Ms."
+      ]
+     }
+    ],
+    "gender": "female",
+    "birthDate": "1965-01-08",
+    "address": [
+     {
+      "city": "Toronto",
+      "state": "ON",
+      "postalCode": "M5T",
+      "country": "CA"
+     }
+    ]
+   },
+   "request": {
+    "method": "PUT",
+    "url": "Patient/btc-ontario-002"
+   }
+  },
+  {
+   "resource": {
+    "resourceType": "Procedure",
+    "status": "completed",
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "243085009",
+       "display": "Oral health education (procedure)"
+      }
+     ],
+     "text": "Oral health education (procedure)"
+    },
+    "performedPeriod": {
+     "start": "2026-05-08T23:10:06-04:00",
+     "end": "2026-05-08T23:26:29-04:00"
+    },
+    "subject": {
+     "reference": "Patient/btc-ontario-002"
+    },
+    "id": "btc-ontario-002-proc-0",
+    "meta": {
+     "tag": [
+      {
+       "system": "urn:before-the-chair:source",
+       "code": "synthea"
+      }
+     ]
+    }
+   },
+   "request": {
+    "method": "PUT",
+    "url": "Procedure/btc-ontario-002-proc-0"
+   }
+  },
+  {
+   "resource": {
+    "resourceType": "Procedure",
+    "status": "completed",
+    "code": {
+     "coding": [
+      {
+       "system": "http://snomed.info/sct",
+       "code": "274788003",
+       "display": "Examination of gingivae (procedure)"
+      }
+     ],
+     "text": "Examination of gingivae (procedure)"
+    },
+    "performedPeriod": {
+     "start": "2026-05-08T22:15:45-04:00",
+     "end": "2026-05-08T23:10:06-04:00"
+    },
+    "subject": {
+     "reference": "Patient/btc-ontario-002"
+    },
+    "id": "btc-ontario-002-proc-1",
+    "meta": {
+     "tag": [
+      {
+       "system": "urn:before-the-chair:source",
+       "code": "synthea"
+      }
+     ]
+    }
+   },
+   "request": {
+    "method": "PUT",
+    "url": "Procedure/btc-ontario-002-proc-1"
+   }
+  }
+ ]
+}
